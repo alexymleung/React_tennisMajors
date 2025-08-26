@@ -1,0 +1,34 @@
+I want to create a 5 page react app.
+the homepage contains links to the rest of the four pages.
+the four pages will features the four grand slams in golf.
+
+Page 2 with first introduce the The Masters
+Page 3 the US Open, since it is played in different venues each year, I want to feature, the Pebble Beach, one of the most famous golf course
+Page 4 the British Open, featuring St. Andrews, the home of golf
+Page 5 the PGA ChampionShip, should feature Oakmont Country Club( has hosted the PGA Championship three times in its history: in 1922, won by Gene Sarazen; in 1951, won by Sam Snead; and in 1978, won by John Mahaffey) 
+
+the four pages should include brief history, ticketing information, and attractions, and also travel guides for the interested.
+
+the design of the web page should be 
+1. react-based, 
+2. with responsive design, e.g @media 576px {} for mobile.
+3. including multimedia element, e.g. include a youtube link.
+4. The front page should have a background video feature, that is eye-ball attractive. while the links should hover in the foreground.
+
+now, please update the youtube links, please note that only one video is needed, and I would like to change the caption to Past Champions - "name"
+aus Open
+Past Champion - Djokovic
+https://www.youtube.com/watch?v=7Dp-ks7rfqQ&pp=ygUmYXVzdHJhbGlhbiBvcGVuIHBhc3QgY2hhbXBpb24gZGpva292aWM%3D
+
+French Open
+Past Champion - Nadal
+https://www.youtube.com/watch?v=xnG39b0qvZ0&pp=ygUgZnJlbmNoIG9wZW4gIHBhc3QgY2hhbXBpb24gbmFkYWw%3D
+
+Wimbledon
+Past Champion - Roger Federer
+https://www.youtube.com/watch?v=ZFLTQTtk-q8&pp=ygUod2ltYmxlZG9uIGZvcm1lciBjaGFtcGlvbnMgcm9nZXIgZmVkZXJlcg%3D%3D
+
+US Open
+Past Champion - Carlos Alcaraz
+https://www.youtube.com/watch?v=EV85IhQB4gA&pp=ygUWVVMgb3BlbiBwYXN0IGNoYW1waW9ucw%3D%3D
+
