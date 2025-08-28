@@ -12,7 +12,7 @@ function App() {
   //   import.meta.env.MODE === "production" ? "/react_TennisMajors" : "/";
 
   return (
-    <Router basename={"/react_TennisMajors"}>
+    <Router basename={"/React_tennisMajors"}>
       <div className="App">
         <Navbar />
         <div className="main-content">
